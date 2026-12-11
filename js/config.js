@@ -5,7 +5,7 @@ export const ALLOWED_EMAILS = ['polo1314502@gmail.com'];
 
 // Google Cloud「網頁應用程式」用戶端 ID。這是公開值，不要把用戶端密鑰放進這個網站。
 // 已授權的 JavaScript 來源要包含實際網址，例如 http://localhost:8080 與部署後的 https 來源。
-export const GOOGLE_CLIENT_ID = '';
+export const GOOGLE_CLIENT_ID = '758009150700-ugo99j89t1qqn46c9atlnt9pp7hudues.apps.googleusercontent.com';
 
 export const GAME_VERSION = '1.0.0';
 export const GAME_W = 390;

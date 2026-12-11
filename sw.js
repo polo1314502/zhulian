@@ -1,5 +1,5 @@
 // 網路優先，離線才用快取。更新遊戲後連上網再開一次就會拿到新檔。
-const CACHE = 'zhulian-v6';
+const CACHE = 'zhulian-v7';
 const ASSETS = [
   './index.html',
   './manifest.json',
